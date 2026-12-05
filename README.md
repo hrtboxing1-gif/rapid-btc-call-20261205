@@ -17,7 +17,7 @@ python3 main.py
 ```
 
 Writes the entry line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
-Standard library only, no network calls.
+Standard library only, no network calls. The program validates the line first: 1–160 characters, a single line, exactly one sentence, a dollar price level present, ending with sentence punctuation.
 
 ---
 
